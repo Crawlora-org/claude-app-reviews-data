@@ -1,0 +1,11 @@
+platform,stars,written_sample_count,written_sample_percent,true_aggregate_count,true_aggregate_percent
+app_store,1,278,29.6,8746,4.3
+app_store,2,72,7.7,2071,1.0
+app_store,3,91,9.7,3513,1.7
+app_store,4,90,9.6,8900,4.4
+app_store,5,408,43.5,178207,88.5
+google_play,1,71,25.4,49324,8.0
+google_play,2,14,5.0,9223,1.5
+google_play,3,16,5.7,13364,2.2
+google_play,4,17,6.1,35722,5.8
+google_play,5,161,57.7,506359,82.5
