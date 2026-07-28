@@ -4,7 +4,7 @@ Aggregates over **1,610 real reviews and posts** about the Claude by Anthropic a
 App Store reviews, 279 Google Play reviews, and 392 Reddit posts from r/ClaudeAI — theme-coded
 into 8 categories, snapshot **2026-07-16**.
 
-Companion to the study **[What 1,610 Reviews of the Claude App Reveal: It's the Money, Not the Model](https://crawlora.net/blog/claude-app-reviews-money-not-model)**.
+Companion to the study **[What 1,610 Reviews of the Claude App Reveal: It's the Money, Not the Model](https://crawlora.net/blog/claude-app-reviews-money-not-model?utm_source=github&utm_medium=referral&utm_campaign=claude-app-reviews-money-not-model)**.
 
 ## Headline findings
 
@@ -29,7 +29,7 @@ Companion to the study **[What 1,610 Reviews of the Claude App Reveal: It's the 
 
 ## Methodology
 
-Reviews and posts were pulled via the [Crawlora](https://crawlora.net) web-data API on
+Reviews and posts were pulled via the [Crawlora](https://crawlora.net?utm_source=github&utm_medium=referral&utm_campaign=claude-app-reviews-money-not-model) web-data API on
 2026-07-16: App Store reviews (both `mostRecent` and `mostHelpful` sort orders, 10 pages each),
 Google Play reviews (`newest`, `rating`, and `helpfulness` sorts, 100 each), and Reddit posts
 from r/ClaudeAI (`top`/month, `top`/year, `hot`, plus three targeted searches). Each item was
