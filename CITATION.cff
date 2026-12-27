@@ -13,12 +13,12 @@ abstract: >-
   Aggregates over 1,610 reviews and posts about the Claude by Anthropic app —
   939 iOS App Store reviews, 279 Google Play reviews, and 392 Reddit posts
   from r/ClaudeAI (snapshot 2026-07-16), theme-coded into 8 categories
-  (pricing, rate-limits, bugs/reliability, comparisons to rivals, model-
-  degradation complaints, safety refusals, memory/context loss, quality
+  (pricing, rate-limits, bugs/reliability, comparisons to rivals,
+  model-degradation complaints, safety refusals, memory/context loss, quality
   praise). Pricing and rate-limits combined form the largest theme in all
-  three independent corpora. Includes the written-review-vs-true-rating-
-  aggregate star distribution, a 15-day App Store rank history, and a
-  competitive benchmark against ChatGPT, Gemini, Grok, and Perplexity.
+  three independent corpora. Includes the
+  written-review-vs-true-rating-aggregate star distribution, a 15-day App
+  Store rank history, and a competitive benchmark against ChatGPT, Gemini, Grok, and Perplexity.
 keywords:
   - claude
   - anthropic
